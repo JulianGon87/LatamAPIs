@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Monedas Nacional</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js" defer></script>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Conversor de monedas Nacional</h1>
+        </header>
+
+        <section class="form-section">
+            <div id="error-message" class="error-msg hidden"></div>
+
+            <label for="monto">Pesos CLP</label>
+            <div class="form-group">
+                <input type="number" id="monto" placeholder="Ingrese el monto en CLP" min="1">
+            </div>
+
+            <label for="moneda">Moneda a convertir:</label>
+            <div class="form-group">
+                <select id="moneda">
+                    <option value="">Seleccione moneda</option>
+                    <option value="dolar">Dólar</option>
+                    <option value="euro">Euro</option>
+                </select>
+                <button id="btn-buscar" class="btn-agregar">Buscar</button>
+            </div>
+        </section>
+
+        <section class="content">
+            <aside class="resumen">
+                <p id="resultado" class="counter">Resultado: $0.00</p>
+            </aside>
+
+            <div class="chart-container tabla-container">
+                <canvas id="historial-chart"></canvas>
+            </div>
+        </section>
+    </div>
+
+    <script src="assets/js/script.js"></script>
+</body>
+
+</html>
